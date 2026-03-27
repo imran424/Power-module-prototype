@@ -620,6 +620,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -632,7 +640,7 @@
         "uuid": "6f796cf7-a4a4-471d-aaad-07e3c764d6f1"
       }
     ],
-    "used_designators": "U1,C1-7,L1,#PWR1-8,J1-3,R1-7,Q1-2",
+    "used_designators": "#PWR1-8,Cout1,Cboot1,Ccomp1-2,Cin1,J1-2,Cvcc1,Cvdda1,L1,M1-2,Rcomp1,Rconfig1,Rfbb1,Rfbt1,Rpg1,Rsense1,Rt1,U1",
     "variants": []
   },
   "sheets": [
