@@ -640,7 +640,7 @@
         "uuid": "6f796cf7-a4a4-471d-aaad-07e3c764d6f1"
       }
     ],
-    "used_designators": "#PWR1-8,Cout1,Cboot1,Ccomp1-2,Cin1,J1-2,Cvcc1,Cvdda1,L1,M1-2,Rcomp1,Rconfig1,Rfbb1,Rfbt1,Rpg1,Rsense1,Rt1,U1",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
